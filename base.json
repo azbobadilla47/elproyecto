@@ -1,0 +1,58 @@
+[
+  {
+    "pelicula": "pelicula 1",
+    "lanzamiento": "1990",
+    "genero": "terror",
+    "descripcion": "buena",
+    "rating": "8/10",
+    "cartel": "carteles/cartel1.jpg"
+  },
+  {
+    "pelicula": "pelicula 2",
+    "lanzamiento": "2000",
+    "genero": "comedia",
+    "descripcion": "mala",
+    "rating": "3/10",
+    "cartel": "carteles/cartel2.jpg"
+  },
+  {
+    "pelicula": "pelicula 3",
+    "lanzamiento": "2010",
+    "genero": "animacion",
+    "descripcion": "maomeno",
+    "rating": "5/10",
+    "cartel":"carteles/cartel3.jpg"
+  },
+  {
+    "pelicula": "pelicula 4",
+    "lanzamiento": "2020",
+    "genero": "musical",
+    "descripcion": "obra maestra",
+    "rating": "7/10",
+    "cartel":"carteles/cartel4.jpeg"
+  },
+  {
+    "pelicula": "pelicula 5",
+    "lanzamiento": "2026",
+    "genero": "misterio",
+    "descripcion": "obra maestra",
+    "rating": "10/10",
+    "cartel":"carteles/cartel5.jpg"
+  },
+  {
+    "pelicula":"pelicula 6",
+    "lanzamiento": "2002",
+    "genero": "acción",
+    "descripcion": "estupenda",
+    "rating": "9/10",
+    "cartel":"carteles/cartel6.jpg" 
+  },
+   {
+    "pelicula":"pelicula 7",
+    "lanzamiento": "2023",
+    "genero": "deportes",
+    "descripcion": "leyenda",
+    "rating": "22/10",
+    "cartel":"carteles/cartel7.jpg" 
+  }
+]
